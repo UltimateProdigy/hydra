@@ -1,0 +1,7 @@
+{
+  "name": "hydra-root",
+  "private": true,
+  "workspaces": [
+    "gateway"
+  ]
+}

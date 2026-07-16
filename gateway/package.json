@@ -1,0 +1,15 @@
+{
+  "name": "hydra-gateway",
+  "version": "1.0.0",
+  "main": "src/gateway.ts",
+  "scripts": {
+    "dev": "tsx src/gateway.ts"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.9",
+    "typescript": "^5.7.2"
+  }
+}
